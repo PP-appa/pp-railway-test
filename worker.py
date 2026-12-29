@@ -1,6 +1,7 @@
 import time
 import urllib.request
 from datetime import datetime, timezone
+print('heartbeat starting', flush=True)
 
 while True:
     ts = datetime.now(timezone.utc).isoformat()
